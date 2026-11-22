@@ -685,6 +685,7 @@ body.home .sulci-layer{opacity:.82}
 /* footer logo bottom-left by the bio, as large as the homepage header logo */
 .site-foot .foot-logo{width:116px;height:116px}
 @media (max-width:640px){.site-foot .foot-logo{width:72px;height:72px}}
+.site-foot .foot-logo-link{flex:none;display:block;line-height:0;text-decoration:none;color:inherit}
 /* slim maroon bar: just tall enough for the logo, no facets, no dots, no nav */
 .band--slim{background:#7a2e30 !important;background-image:none !important;min-height:0;padding:0;position:relative}
 .band--slim::before,.band--slim::after{display:none !important;content:none !important}
