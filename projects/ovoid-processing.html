@@ -40,6 +40,18 @@
 <footer class="site-foot site-foot--mini"><div class="container foot-mini"><a class="foot-about-link" href="../about.html">About</a></div></footer>
 <script>window.__BGV_DEFAULT="a600";</script>
 <script src="../js/bg-variants.js" defer></script>
+<script>
+(function(){
+  var h=location.hash;
+  if(h!=='#toggle-goatcounter'&&h!=='#toggle-umami')return;
+  var tracking=localStorage.getItem('skipgc')!=='t'||localStorage.getItem('umami.disabled')!=='1';
+  if(tracking){localStorage.setItem('skipgc','t');localStorage.setItem('umami.disabled','1');}
+  else{localStorage.removeItem('skipgc');localStorage.removeItem('umami.disabled');}
+  try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+  alert(tracking?'Site analytics (GoatCounter and Umami) are now off.':'Site analytics (GoatCounter and Umami) are now on.');
+})();
+</script>
 <script data-goatcounter="https://mindingdata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="71c10b85-d32f-4cdf-8b8d-6cfd295dccd0" data-domains="minding-data.github.io"></script>
 </body>
 </html>
