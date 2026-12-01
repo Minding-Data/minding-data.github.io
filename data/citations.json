@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-01T10:33:43-05:00",
+  "source": "openalex",
+  "mailto": "citations@minding-data.github.io",
+  "works": {
+    "10.1038/d41586-024-03996-w": {
+      "cited_by_count": 0,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W4405192425",
+      "title": "Bad bar charts distort data — and pervade biology"
+    },
+    "10.1080/02643294.2026.2755076": {
+      "cited_by_count": 0,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W4417424612",
+      "title": "A case study of early-emerging prosopometamorphopsia"
+    },
+    "10.1109/tvcg.2026.3675047": {
+      "cited_by_count": 1,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W7138049194",
+      "title": "The Bar-Tip Limit Error in Bar Charts: Exploring Its Relationship to the Within-the-Bar Bias"
+    },
+    "10.1167/jov.20.11.1185": {
+      "cited_by_count": 2,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W3095482645",
+      "title": "Toward a Science of Effect Size Perception: the Case of Introductory Psychology Textbooks"
+    },
+    "10.1167/jov.21.12.17": {
+      "cited_by_count": 22,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W3215854892",
+      "title": "Two graphs walk into a bar: Readout-based measurement reveals the Bar-Tip Limit error, a common, categorical misinterpretation of mean bar graphs"
+    },
+    "10.1167/jov.21.9.2602": {
+      "cited_by_count": 1,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W3197758760",
+      "title": "The Bar-Tip Limit Error: a Common, Qualitative Misinterpretation of Bar Graphs of Means Revealed by the DDoG Method"
+    },
+    "10.1167/jov.22.14.3968": {
+      "cited_by_count": 3,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W4311556781",
+      "title": "How bar graphs deceive: readout-based measurement reveals three fallacies"
+    },
+    "10.1167/jov.22.14.4432": {
+      "cited_by_count": 3,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W4311804723",
+      "title": "Bar graphs of mean values produce inflated and variable estimates of effect size"
+    },
+    "10.1167/jov.22.14.4453": {
+      "cited_by_count": 1,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W4311803412",
+      "title": "Does the classic flanker task miss the target? Adding spatial jitter reveals a doubling of effect size."
+    },
+    "10.1167/jov.25.9.2468": {
+      "cited_by_count": 0,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W4412439333",
+      "title": "Visualized averages produce polarized sentiment"
+    },
+    "10.1167/jov.25.9.2563": {
+      "cited_by_count": 0,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W4412462414",
+      "title": "The Paradox of Certainty: Graphed Ensembles Convey Averages Better than Graphed Averages"
+    },
+    "10.1167/jov.25.9.2911": {
+      "cited_by_count": 3,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W4412439056",
+      "title": "Two cases of prosopometamorphopsia whose distortions are face-specific in daily life and in testing with 510 object categories"
+    },
+    "10.31234/osf.io/2xrw3_v2": {
+      "cited_by_count": 0,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W4413964680",
+      "title": "Average-Blindness and Ensemble-Acuity: When Plotted Raw Data Conveys Averages Better Than Plotted Averages"
+    },
+    "10.31234/osf.io/4nyh5_v2": {
+      "cited_by_count": 0,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W7131109092",
+      "title": "Graphs of averages exaggerate and sow disagreement"
+    },
+    "10.31234/osf.io/peqkc_v1": {
+      "cited_by_count": 0,
+      "status": "ok",
+      "openalex_id": "https://openalex.org/W4416583940",
+      "title": "ESTABLISHMENT OF FACE-SPECIFIC AND GENERAL-DISTORTION PROSOPOMETAMORPHOPSIA TYPES: A NEW TEST, A MULTIPLE CASE STUDY, AND FURTHER INVESTIGATIONS"
+    }
+  }
+}
