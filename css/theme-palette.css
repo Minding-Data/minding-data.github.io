@@ -1006,3 +1006,8 @@ body:is(.inner--sage,.inner--mauve,.inner--slate) .inner-crumbs ol,body:is(.inne
 .pub-thumbs{grid-column:2;grid-row:1 / span 2;align-self:center;display:flex;flex-direction:column;gap:.5rem}
 .pub-thumbs .pub-thumb{grid-column:auto;grid-row:auto}
 .poster-page .poster-note{max-width:68ch;margin:.2rem 0 .8rem}
+
+/*/* 2026-12-04: Contact link centered under the inner-pager brain logo */
+.pg-home-wrap{display:flex;flex-direction:column;align-items:center;gap:.2rem;justify-self:center}
+.pg-home-contact{font-size:.82rem;color:var(--muted);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.pg-home-contact:hover,.pg-home-contact:focus-visible{color:#6a1416}
