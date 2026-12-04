@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact</title>
+<meta name="description" content="How to reach Sarah H. Kerns.">
+<meta name="theme-color" content="#3b3f9c">
+<link rel="preload" href="fonts/SourceSerif4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/theme-palette.css">
+</head>
+<body class="inner inner--maroon area--none contact-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="band band--inner">
+<div class="container topbar topbar--home">
+  <nav class="topnav" aria-label="Site"><a href="cv.html">CV</a><a class="nav-2line" href="professional-profiles.html">Professional<br>Profiles</a><a href="contact.html">Contact</a><a title="Home" class="logo-mark" href="index.html" aria-label="Minding Data home"><img src="images/MindingData_logo_D2.svg" width="36" height="36" alt=""></a></nav>
+</div>
+<canvas class="dot-edge" aria-hidden="true"></canvas>
+</header>
+<main id="main" class="container page-main inner-main inner-main--slim">
+<nav class="inner-crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">Contact</span></li></ol></nav>
+<h1 class="visually-hidden">Contact</h1>
+<style>
+.ct-intro{text-align:center;font-size:1.3rem;margin:0 0 1.5rem}
+.ct-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.ct-card{border-top:6px solid var(--c);background:#fff;border-radius:10px;padding:1.25rem;box-shadow:0 0 0 1px var(--line-strong,#ddd);display:flex;flex-direction:column;gap:.9rem}
+.ct-card h2{font-size:1.15rem;margin:0}
+.ct-btn{display:block;text-decoration:none;background:color-mix(in srgb,var(--c) 18%,#fff);border:2px solid var(--c);border-radius:8px;padding:.7rem .9rem;color:var(--ink,#222);transition:transform .15s}
+.ct-btn:hover,.ct-btn:focus-visible{background:color-mix(in srgb,var(--c) 32%,#fff);transform:translateY(-2px)}
+.ct-btn .l{display:block;font-weight:600}.ct-btn .a{display:block;font-size:.95rem;word-break:break-all;user-select:all}
+.ct-copy{align-self:flex-start;font:inherit;font-size:.85rem;background:none;border:1px solid var(--line-strong,#bbb);border-radius:6px;padding:.25rem .6rem;cursor:pointer}
+.ct-links{text-align:center;margin-top:1.75rem}.ct-links a{margin:0 .5rem;white-space:nowrap}
+@media (max-width:860px){.ct-grid{grid-template-columns:1fr}}
+</style>
+<p class="ct-intro">Happy to talk about measures, memory, graphs, or nanodiamonds.</p>
+<div class="ct-grid">
+<section class="ct-card" style="--c:var(--sage)"><h2>Neuroscience: memory, learning, and perception</h2><a class="ct-btn" href="mailto:sarah.kerns.science@gmail.com"><span class="l">Email me about neuroscience</span><span class="a">sarah.kerns.science@gmail.com</span></a><button class="ct-copy" data-a="sarah.kerns.science@gmail.com">Copy address</button></section>
+<section class="ct-card" style="--c:var(--mauve)"><h2>Graph cognition and data communication</h2><a class="ct-btn" href="mailto:sarah.kerns@wellesley.edu"><span class="l">Email me about graphs and data</span><span class="a">sarah.kerns@wellesley.edu</span></a><button class="ct-copy" data-a="sarah.kerns@wellesley.edu">Copy address</button></section>
+<section class="ct-card" style="--c:var(--slate)"><h2>Functionalized nanodiamonds and <em>Borrelia</em></h2><a class="ct-btn" href="mailto:sarah.kerns@femtosci.com"><span class="l">Email me about nanodiamonds</span><span class="a">sarah.kerns@femtosci.com</span></a><button class="ct-copy" data-a="sarah.kerns@femtosci.com">Copy address</button></section>
+</div>
+<p class="ct-links"><a href="cv.html">CV</a> · <a href="professional-profiles.html">Professional Profiles</a> · <a href="https://orcid.org/0000-0001-7813-8884">ORCID</a> · <a href="https://scholar.google.com/citations?hl=en&amp;user=qzGorygAAAAJ">Google Scholar</a> · <a href="https://www.researchgate.net/profile/Sarah_Kerns3">ResearchGate</a> · <a href="https://www.webofscience.com/wos/author/record/RND-4324-2026">Web of Science</a> · <a href="https://osf.io/ycxkt/">OSF</a> · <a href="https://github.com/srhkerns">GitHub</a></p>
+</main>
+<footer class="site-foot site-foot--mini"><div class="container foot-mini"><a href="index.html">Home</a><span class="foot-sep" aria-hidden="true"> · </span><a class="foot-about-link" href="about.html">About</a></div></footer>
+<script src="js/bg-geom.js" defer></script>
+<script src="js/inner-edge.js" defer></script>
+<script>window.__BGV_DEFAULT="a600";</script>
+<script src="js/bg-variants.js" defer></script>
+<script>document.querySelectorAll('.ct-copy').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard&&navigator.clipboard.writeText(b.dataset.a).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy address',1500)})}))</script>
+</body></html>
