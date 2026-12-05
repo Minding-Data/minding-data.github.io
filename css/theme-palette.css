@@ -1011,3 +1011,11 @@ body:is(.inner--sage,.inner--mauve,.inner--slate) .inner-crumbs ol,body:is(.inne
 .pg-home-wrap{display:flex;flex-direction:column;align-items:center;gap:.2rem;justify-self:center}
 .pg-home-contact{font-size:.82rem;color:var(--muted);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .pg-home-contact:hover,.pg-home-contact:focus-visible{color:#6a1416}
+
+/* 2026-12-05: About link centered under the header brain logo on 2nd-level topic pages */
+.logo-mark-wrap{display:inline-flex;flex-direction:column;align-items:center;gap:.15rem;flex:none;margin-left:.1rem}
+.logo-mark-wrap .logo-mark{margin-left:0}
+.logo-mark-about{font-size:.82rem;line-height:1;color:#fff;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.logo-mark-about:hover,.logo-mark-about:focus-visible{color:#fff;text-decoration-thickness:2px}
+.band .logo-mark-about:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media (max-width:640px){.logo-mark-about{font-size:.75rem}}
