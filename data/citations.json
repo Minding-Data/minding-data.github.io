@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T09:07:59-05:00",
+  "updated": "2026-12-14T09:07:04-05:00",
   "source": "openalex",
   "mailto": "citations@minding-data.github.io",
   "works": {
@@ -22,7 +22,7 @@
       "title": "The Bar-Tip Limit Error in Bar Charts: Exploring Its Relationship to the Within-the-Bar Bias"
     },
     "10.1167/jov.20.11.1185": {
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "status": "ok",
       "openalex_id": "https://openalex.org/W3095482645",
       "title": "Toward a Science of Effect Size Perception: the Case of Introductory Psychology Textbooks"
