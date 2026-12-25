@@ -39,7 +39,7 @@
 </article>
 <section class="card downloads" aria-labelledby="dl-h">
   <h2 id="dl-h">Honors thesis downloads</h2>
-  <p><a class="btn btn-primary" href="https://repository.wellesley.edu/object/ir858" target="_blank" rel="noopener">Download page, Wellesley College Digital Repository</a></p>
+  <p><a class="btn btn-primary" href="https://repository.wellesley.edu/object/ir858" target="_blank" rel="noopener">Download page, Wellesley College Digital Repository</a> (<a class="backup-link" href="../files/backups/Kerns_2019_Evaluating_anecdotal_Lyme_treatments_honors_thesis.pdf" target="_blank" rel="noopener">PDF</a>)</p>
   <dl class="facts">
     <dt>First year</dt><dd>439 international downloads </dd>
     <dt>Readership map</dt><dd><a href="../files/Kerns_thesis_readership_map_2019-06_to_2020-02.jpg" target="_blank" rel="noopener">Readership map (June 2019 - Feb 2020)</a></dd>
@@ -50,7 +50,7 @@
   <h2 id="works-h">Published work</h2>
   <h3 class="works-h3">Publications and preprints</h3>
   <ol class="pub-list">
-    <li class="pub"><span class="pub-kind">Thesis</span><p class="pub-apa"><strong>Kerns, S.</strong> (2019). <i>Evaluating anecdotal Lyme disease treatments for Borrelia-inhibitory properties</i>. [Honors thesis, Wellesley College]. Wellesley College Digital Repository. Research conducted with the Antimicrobial Discovery Center, Northeastern University. <a href="https://repository.wellesley.edu/object/ir858" target="_blank" rel="noopener">https://repository.wellesley.edu/object/ir858</a></p></li>
+    <li class="pub"><span class="pub-kind">Thesis</span><p class="pub-apa"><strong>Kerns, S.</strong> (2019). <i>Evaluating anecdotal Lyme disease treatments for Borrelia-inhibitory properties</i>. [Honors thesis, Wellesley College]. Wellesley College Digital Repository. Research conducted with the Antimicrobial Discovery Center, Northeastern University. <a href="https://repository.wellesley.edu/object/ir858" target="_blank" rel="noopener">https://repository.wellesley.edu/object/ir858</a> (<a class="backup-link" href="../files/backups/Kerns_2019_Evaluating_anecdotal_Lyme_treatments_honors_thesis.pdf" target="_blank" rel="noopener">PDF</a>)</p></li>
   </ol>
   <h3 class="works-h3">Presentations</h3>
   <ol class="pub-list">
@@ -78,14 +78,13 @@
 (function(){
   var h=location.hash;
   if(h!=='#toggle-goatcounter'&&h!=='#toggle-umami')return;
-  var tracking=localStorage.getItem('skipgc')!=='t'||localStorage.getItem('umami.disabled')!=='1';
-  if(tracking){localStorage.setItem('skipgc','t');localStorage.setItem('umami.disabled','1');}
-  else{localStorage.removeItem('skipgc');localStorage.removeItem('umami.disabled');}
+  var tracking=localStorage.getItem('umami.disabled')!=='1';
+  if(tracking){localStorage.setItem('umami.disabled','1');}
+  else{localStorage.removeItem('umami.disabled');}
   try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
-  alert(tracking?'Site analytics (GoatCounter and Umami) are now off.':'Site analytics (GoatCounter and Umami) are now on.');
+  alert(tracking?'Site analytics (Umami) are now off.':'Site analytics (Umami) are now on.');
 })();
 </script>
-<script data-goatcounter="https://mindingdata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="71c10b85-d32f-4cdf-8b8d-6cfd295dccd0" data-domains="minding-data.github.io"></script>
 </body>
 </html>

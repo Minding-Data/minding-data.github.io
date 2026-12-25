@@ -32,7 +32,7 @@
 <p class="pub-apa poster-cite"><strong>Kerns, S. H.</strong>, &amp; Germine, L. (2022, November). <i>Exploring the childhood trauma monolith: A large-scale multivariate analysis of childhood adversity</i>. Poster, International Society for Traumatic Stress Studies (ISTSS) Annual Meeting, Atlanta, GA.</p>
 <section class="poster-abstract" aria-labelledby="abs-h"><h2 id="abs-h">Abstract</h2><p>Childhood abuse has strong, and documented, effects on cognition, development, and adult mental health, yet its several types are often reduced to a single entity. Here we use large-scale multivariate correlation and visualization to expand our understanding of the childhood trauma monolith by exploring patterns in trauma exposure. Administered to 35,000 adults over a period of 10 years, our retrospective childhood adversity questionnaire gathered details regarding education, home culture, and 25 forms of traumatic exposure during childhood. We observed that different types of childhood abuse (such as verbal, physical, sexual, neglect, and witnessed abuse) exhibit within-type consistency and correlate similarly with SES. Cross-type comparisons, however, reveal a dissociation of sexual abuse from the other types. Our findings imply that sexual abuse perpetrators are largely distinct, which may hold implications for mechanisms, effects, and interventions in both the criminal and clinical spheres.</p><p class="poster-abstract-src">ISTSS 2022 abstract #1347358</p></section>
 <figure class="poster-full"><a href="../images/posters/istss2022-childhood-trauma-monolith.jpg"><img src="../images/posters/istss2022-childhood-trauma-monolith.jpg" width="1574" height="1570" alt="Poster: Exploring the childhood trauma monolith: A large-scale multivariate analysis of childhood adversity"></a></figure>
-<p class="poster-links"><a class="badge link-pill" href="https://docs.google.com/document/d/1wWsDxDITZsYCmQb7Ob5LSfedVtP4KprYgJjtiTUeLJ8/edit?usp=sharing" target="_blank" rel="noopener">Link: extra graphs and info</a> <a href="../images/posters/istss2022-childhood-trauma-monolith.jpg">Full-size image</a> <a href="../areas/trauma.html">← Adversity, Social, and Legal Psych</a></p>
+<p class="poster-links"><a class="badge link-pill" href="https://docs.google.com/document/d/1wWsDxDITZsYCmQb7Ob5LSfedVtP4KprYgJjtiTUeLJ8/edit?usp=sharing" target="_blank" rel="noopener">Link: extra graphs and info</a> (<a class="backup-link" href="../files/backups/Kerns_Germine_ISTSS2022_poster_info_page.pdf" target="_blank" rel="noopener">PDF</a>) <a href="../images/posters/istss2022-childhood-trauma-monolith.jpg">Full-size image</a> <a href="../areas/trauma.html">← Adversity, Social, and Legal Psych</a></p>
 </article>
 </main>
 <footer class="site-foot site-foot--mini"><div class="container foot-mini"><a class="foot-about-link" href="../about.html">About</a></div></footer>
@@ -42,14 +42,13 @@
 (function(){
   var h=location.hash;
   if(h!=='#toggle-goatcounter'&&h!=='#toggle-umami')return;
-  var tracking=localStorage.getItem('skipgc')!=='t'||localStorage.getItem('umami.disabled')!=='1';
-  if(tracking){localStorage.setItem('skipgc','t');localStorage.setItem('umami.disabled','1');}
-  else{localStorage.removeItem('skipgc');localStorage.removeItem('umami.disabled');}
+  var tracking=localStorage.getItem('umami.disabled')!=='1';
+  if(tracking){localStorage.setItem('umami.disabled','1');}
+  else{localStorage.removeItem('umami.disabled');}
   try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
-  alert(tracking?'Site analytics (GoatCounter and Umami) are now off.':'Site analytics (GoatCounter and Umami) are now on.');
+  alert(tracking?'Site analytics (Umami) are now off.':'Site analytics (Umami) are now on.');
 })();
 </script>
-<script data-goatcounter="https://mindingdata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="71c10b85-d32f-4cdf-8b8d-6cfd295dccd0" data-domains="minding-data.github.io"></script>
 </body>
 </html>

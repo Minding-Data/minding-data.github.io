@@ -42,7 +42,7 @@
   <h2 id="works-h">Published work</h2>
   <h3 class="works-h3">Presentations</h3>
   <ol class="pub-list">
-    <li class="pub pub--thumb"><span class="pub-kind">Peer-reviewed poster</span><p class="pub-apa"><strong>Kerns, S.</strong>, Awrang Zeb, T. B., &amp; Wilmer, J. (2022). <i>Does the classic flanker task miss the target? Adding spatial jitter reveals a doubling of effect size</i>. Poster, VSS 2022. <i>Journal of Vision</i>, <i>22</i>(14), 4453. <a href="https://doi.org/10.1167/jov.22.14.4453" target="_blank" rel="noopener">https://doi.org/10.1167/jov.22.14.4453</a> <span class="cite-count">Cited by 1</span></p><a class="pub-thumb" href="../posters/vss2022-flanker.html" aria-label="View poster: Does the classic flanker task miss the target? Adding spatial jitter reveals a doubling of effect size"><img src="../images/posters/vss2022-flanker_thumb.jpg" width="360" height="201" loading="lazy" alt="Thumbnail of the poster Does the classic flanker task miss the target? Adding spatial jitter reveals a doubling of effect size"></a></li>
+    <li class="pub pub--thumb"><span class="pub-kind">Peer-reviewed poster</span><p class="pub-apa"><strong>Kerns, S.</strong>, Awrang Zeb, T. B., &amp; Wilmer, J. (2022). <i>Does the classic flanker task miss the target? Adding spatial jitter reveals a doubling of effect size</i>. Poster, VSS 2022. <i>Journal of Vision</i>, <i>22</i>(14), 4453. <a href="https://doi.org/10.1167/jov.22.14.4453" target="_blank" rel="noopener">https://doi.org/10.1167/jov.22.14.4453</a> (<a class="backup-link" href="../files/backups/Kerns_AwrangZeb_Wilmer_2022_VSS_poster_Flanker.pdf" target="_blank" rel="noopener">poster PDF</a>) <span class="cite-count">Cited by 1</span></p><a class="pub-thumb" href="../posters/vss2022-flanker.html" aria-label="View poster: Does the classic flanker task miss the target? Adding spatial jitter reveals a doubling of effect size"><img src="../images/posters/vss2022-flanker_thumb.jpg" width="360" height="201" loading="lazy" alt="Thumbnail of the poster Does the classic flanker task miss the target? Adding spatial jitter reveals a doubling of effect size"></a></li>
   </ol>
   <h3 class="works-h3">In preparation</h3>
   <ol class="pub-list">
@@ -67,14 +67,13 @@
 (function(){
   var h=location.hash;
   if(h!=='#toggle-goatcounter'&&h!=='#toggle-umami')return;
-  var tracking=localStorage.getItem('skipgc')!=='t'||localStorage.getItem('umami.disabled')!=='1';
-  if(tracking){localStorage.setItem('skipgc','t');localStorage.setItem('umami.disabled','1');}
-  else{localStorage.removeItem('skipgc');localStorage.removeItem('umami.disabled');}
+  var tracking=localStorage.getItem('umami.disabled')!=='1';
+  if(tracking){localStorage.setItem('umami.disabled','1');}
+  else{localStorage.removeItem('umami.disabled');}
   try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
-  alert(tracking?'Site analytics (GoatCounter and Umami) are now off.':'Site analytics (GoatCounter and Umami) are now on.');
+  alert(tracking?'Site analytics (Umami) are now off.':'Site analytics (Umami) are now on.');
 })();
 </script>
-<script data-goatcounter="https://mindingdata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="71c10b85-d32f-4cdf-8b8d-6cfd295dccd0" data-domains="minding-data.github.io"></script>
 </body>
 </html>
