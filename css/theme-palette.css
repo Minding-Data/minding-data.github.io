@@ -356,7 +356,7 @@ body.home{background:#f6f2ea url(../images/sulci-left.svg) left -20px top 330px/
 
 /* ultra-subtle crystalline mesh, eased away from the name */
 .band--home::before{content:"";position:absolute;left:0;right:0;top:0;bottom:var(--dz,44px);z-index:0;pointer-events:none;
-  background:url(../images/banner-mesh.svg) center top/1800px auto repeat-x;
+  background:url(../images/banner-mesh-home.svg) center top/1800px auto repeat-x;
   -webkit-mask-image:radial-gradient(ellipse 34% 60% at 50% 42%,rgba(0,0,0,.35) 0%,#000 75%);mask-image:radial-gradient(ellipse 34% 60% at 50% 42%,rgba(0,0,0,.35) 0%,#000 75%)}
 
 /* headers on one line */
